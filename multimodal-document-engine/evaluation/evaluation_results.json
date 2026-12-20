@@ -1,0 +1,531 @@
+[
+  {
+    "document_name": "report.pdf",
+    "category": "text",
+    "question": "When did Project Atlas launch?",
+    "expected_answer": "April",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "April"
+    ],
+    "evidence_terms": [
+      "April"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "report.pdf",
+    "category": "text",
+    "question": "Who is the director?",
+    "expected_answer": "Mira Shah",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "Mira Shah"
+    ],
+    "evidence_terms": [
+      "Mira Shah"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "report.pdf",
+    "category": "text",
+    "question": "Where is the office?",
+    "expected_answer": "Pune",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "Pune"
+    ],
+    "evidence_terms": [
+      "Pune"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "tables.pdf",
+    "category": "table",
+    "question": "How many units of Alpha?",
+    "expected_answer": "10",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "10"
+    ],
+    "evidence_terms": [
+      "10"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "tables.pdf",
+    "category": "table",
+    "question": "What is Beta price?",
+    "expected_answer": "30",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "30"
+    ],
+    "evidence_terms": [
+      "30"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "tables.pdf",
+    "category": "table",
+    "question": "How many units of Gamma?",
+    "expected_answer": "25",
+    "expected_source_pages": [
+      2
+    ],
+    "expected_terms": [
+      "25"
+    ],
+    "evidence_terms": [
+      "25"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "visual.pdf",
+    "category": "chart",
+    "question": "Which quarter has highest sales?",
+    "expected_answer": "Q4",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "Q4"
+    ],
+    "evidence_terms": [
+      "Q4"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "visual.pdf",
+    "category": "chart",
+    "question": "What is Q2 sales?",
+    "expected_answer": "20",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "20"
+    ],
+    "evidence_terms": [
+      "20"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "visual.pdf",
+    "category": "chart",
+    "question": "Which quarter has lowest sales?",
+    "expected_answer": "Q1",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "Q1"
+    ],
+    "evidence_terms": [
+      "Q1"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "visual.pdf",
+    "category": "diagram",
+    "question": "What component follows Client?",
+    "expected_answer": "Gateway",
+    "expected_source_pages": [
+      2
+    ],
+    "expected_terms": [
+      "Gateway"
+    ],
+    "evidence_terms": [
+      "Gateway"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "visual.pdf",
+    "category": "diagram",
+    "question": "What is the final component?",
+    "expected_answer": "Database",
+    "expected_source_pages": [
+      2
+    ],
+    "expected_terms": [
+      "Database"
+    ],
+    "evidence_terms": [
+      "Database"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "scan.pdf",
+    "category": "scan",
+    "question": "Who is the vendor?",
+    "expected_answer": "Cedar Books",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "Cedar Books"
+    ],
+    "evidence_terms": [
+      "Cedar Books"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "scan.pdf",
+    "category": "scan",
+    "question": "What is the receipt number?",
+    "expected_answer": "4712",
+    "expected_source_pages": [
+      1
+    ],
+    "expected_terms": [
+      "4712"
+    ],
+    "evidence_terms": [
+      "4712"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "report.pdf",
+    "category": "numerical",
+    "question": "What is the percentage revenue increase from 2024 to 2025 in West?",
+    "expected_answer": "25",
+    "expected_source_pages": [
+      2
+    ],
+    "expected_terms": [
+      "25"
+    ],
+    "evidence_terms": [
+      "100",
+      "125"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "report.pdf",
+    "category": "numerical",
+    "question": "What is total 2025 revenue across East and West?",
+    "expected_answer": "205",
+    "expected_source_pages": [
+      2,
+      3
+    ],
+    "expected_terms": [
+      "205"
+    ],
+    "evidence_terms": [
+      "125",
+      "80"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "tables.pdf",
+    "category": "cross-page",
+    "question": "Which has more units, Alpha or Gamma?",
+    "expected_answer": "Gamma",
+    "expected_source_pages": [
+      1,
+      2
+    ],
+    "expected_terms": [
+      "Gamma"
+    ],
+    "evidence_terms": [
+      "Gamma"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "report.pdf",
+    "category": "cross-page",
+    "question": "Compare East and West 2025 revenue.",
+    "expected_answer": "West 125, East 80",
+    "expected_source_pages": [
+      2,
+      3
+    ],
+    "expected_terms": [
+      "125",
+      "80"
+    ],
+    "evidence_terms": [
+      "125",
+      "80"
+    ],
+    "expected_evidence_status": "sufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "report.pdf",
+    "category": "abstention",
+    "question": "What is the CEO salary?",
+    "expected_answer": "Insufficient",
+    "expected_source_pages": [],
+    "expected_terms": [],
+    "evidence_terms": [],
+    "expected_evidence_status": "insufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "report.pdf",
+    "category": "abstention",
+    "question": "What is the weather tomorrow?",
+    "expected_answer": "Insufficient",
+    "expected_source_pages": [],
+    "expected_terms": [],
+    "evidence_terms": [],
+    "expected_evidence_status": "insufficient",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  },
+  {
+    "document_name": "tables.pdf",
+    "category": "ambiguous",
+    "question": "What is the price?",
+    "expected_answer": "Ambiguous",
+    "expected_source_pages": [],
+    "expected_terms": [],
+    "evidence_terms": [],
+    "expected_evidence_status": "ambiguous",
+    "actual_answer": null,
+    "actual_source_pages": null,
+    "supporting_evidence": null,
+    "actual_evidence_status": null,
+    "answer_correctness": null,
+    "source_correctness": null,
+    "evidence_correctness": null,
+    "pass": null,
+    "latency_ms": null,
+    "estimated_cost_usd": null,
+    "execution": "not executed"
+  }
+]

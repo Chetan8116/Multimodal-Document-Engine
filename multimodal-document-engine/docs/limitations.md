@@ -1,0 +1,8 @@
+# Limitations and next steps
+- Full integration and dependency compatibility have not been validated in this environment. Test on Python 3.11 with internet and credentials before submission.
+- Docling is best effort; OCR may fail without Tesseract language data. OCR and layout extraction can misread values, merged cells and multi-column order. Heading metadata is not comprehensively populated. Table continuation detection is a matching-header heuristic, not guaranteed reconstruction.
+- Visual detection uses page heuristics; images and vector drawings can be missed. Original images are always included for selected pages. Large document retrieval may miss evidence, and expanded ranks can still favor the same pages. Context is capped. Visual verification is model-based and can be wrong.
+- Arithmetic operands currently require extracted textual quotes; unlabeled chart values cannot be used as exact arithmetic operands. Unit conversion is not implemented. Conflicting claims depend on model detection.
+- Synthetic evaluation covers 20 questions across four PDFs, but does not exhaust all requested chart types, merged-cell layouts or unseen public documents. Automated term matching is only a proxy. No live scores are available.
+- PDF highlight geometry assumes unrotated pages; rotation/crop boxes can cause misalignment. No authentication: run on localhost only. Uploaded page images are transmitted to Gemini. No durable queue or multi-process coordination. Add request-level concurrency limits and proxy upload limits for public deployment.
+- Metrics are event records rather than a production monitoring system. Pricing excludes any provider-specific thinking/caching charges unless represented in reported token counts. Failed calls may have unreported usage.
