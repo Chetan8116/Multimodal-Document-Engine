@@ -1,1 +1,0 @@
-# Multimodal-Document-Engine
